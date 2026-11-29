@@ -1,22 +1,28 @@
-# CTF Challenge of the Day — 2026-11-28
+# CTF Challenge of the Day — 2026-11-29
 
 > Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
 
-## [BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)
+## [Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 0.0 |
-| Organizer | SAFCSP |
-| Start | 2026-12-01 |
-| End | 2026-12-03 |
+| Weight | 0 |
+| Organizer | OteriHack |
+| Start | 2026-12-19 |
+| End | 2026-12-20 |
 
 ### Description
 
-Black Hat MEA Capture The Flag (CTF) 2026 ?
+RÉSERVÉ UNIQUEMENT AUX LYCÉENS
 
-The Black Hat MEA Capture The Flag (CTF) is the largest cybersecurity competition in the region and officially the largest Capture The Flag competition in the world, recognized with a Guinness World Record. Organized by the Saudi Federation for Cybersec...
+# Cyber Ninja CTF 2026 – BLACKOUT
+
+Gardez Paris allumé !
+
+Le Cyber Ninja CTF revient pour sa 3e édition avec BLACKOUT, une compétition nationale de cybersécurité organisée par OTERIA Cyber School et destinée aux lycéens de toute la France.
+
+Cette année, un mys...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
