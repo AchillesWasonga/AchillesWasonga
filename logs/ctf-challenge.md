@@ -1,28 +1,20 @@
-# CTF Challenge of the Day — 2026-11-29
+# CTF Challenge of the Day — 2026-11-30
 
-> Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
 
-## [Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)
+## [bi0sCTF 2026](https://ctf.bi0s.in/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 0 |
-| Organizer | OteriHack |
-| Start | 2026-12-19 |
-| End | 2026-12-20 |
+| Weight | 79.51 |
+| Organizer | bi0s |
+| Start | 2026-12-05 |
+| End | 2026-12-06 |
 
 ### Description
 
-RÉSERVÉ UNIQUEMENT AUX LYCÉENS
-
-# Cyber Ninja CTF 2026 – BLACKOUT
-
-Gardez Paris allumé !
-
-Le Cyber Ninja CTF revient pour sa 3e édition avec BLACKOUT, une compétition nationale de cybersécurité organisée par OTERIA Cyber School et destinée aux lycéens de toute la France.
-
-Cette année, un mys...
+Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experienc...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
