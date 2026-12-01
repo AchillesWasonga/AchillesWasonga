@@ -1,6 +1,6 @@
-# Platform Stats — 2026-11-30
+# Platform Stats — 2026-12-01
 
-> Auto-fetched daily · Last updated: 12:00 UTC
+> Auto-fetched daily · Last updated: 12:01 UTC
 
 ## TryHackMe · webstyr
 
