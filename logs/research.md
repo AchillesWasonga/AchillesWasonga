@@ -1,28 +1,30 @@
-# Security Research — 2026-11-30
+# Security Research — 2026-12-01
 
-> Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:03 UTC
+> Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:04 UTC
 
 ## Hacker News · Security & Hacking
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) | 295 | 148 |
-| [Ask HN: What software and hardware are you sing for self hosted LLM rigs?](https://news.ycombinator.com/item?id=50695664) | 25 | 7 |
-| [Hacker Laws](https://github.com/dwmkerr/hacker-laws) | 136 | 20 |
-| [Cryptography Incident Review Group](https://cirg.org/) | 179 | 89 |
+| [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) | 674 | 332 |
+| [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/) | 131 | 20 |
+| [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) | 225 | 185 |
+| [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) | 513 | 173 |
+| [How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/) | 84 | 11 |
+| [Show HN: ZAR – A new archive format with history, deduplication, encryption](https://github.com/brmmm3/zar-rs) | 37 | 18 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [Monitoring Activations for Real-Time Detection of Cyber Misuse](http://arxiv.org/abs/2611.37857v1) | Carlo Alfano, Adam Stein et al. | 2026-11-27 |
-| [Learning Privately from Graphs: Privacy Amplification via Structured Subsampling](http://arxiv.org/abs/2611.37840v1) | Amit Saha, Kevin Jacob et al. | 2026-11-27 |
-| [Human Reviewers' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment](http://arxiv.org/abs/2611.37680v1) | Emanuele Iannone, Maria Camporese et al. | 2026-11-27 |
-| [Quantifying the Risk of Software Attacks Using Formal Verification](http://arxiv.org/abs/2611.37588v1) | Florian Lanzinger, Frederik Reiche et al. | 2026-11-27 |
-| [RRC Ping-Pong: Pre-Authentication Denial-of-Service Loops in 4G and 5G](http://arxiv.org/abs/2611.37545v1) | Elias Nechwatal, Dominik Brunke et al. | 2026-11-27 |
-| [From Architectural Traces to Conditional Key-Recovery Bounds for Deterministic secp256k1 ECDSA](http://arxiv.org/abs/2611.37502v1) | Ilia Prosianoi | 2026-11-27 |
-| [From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents](http://arxiv.org/abs/2611.37500v1) | Zhuotao Lian, Ming-Feng Tsai et al. | 2026-11-27 |
-| [Building Resilience in Immature Organisations Against Cyber Crises Through Immersive Training](http://arxiv.org/abs/2611.37487v1) | Marc Parenthoen, Jose Manuel Castillo et al. | 2026-11-27 |
+| [Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era Transitions](http://arxiv.org/abs/2611.41880v1) | Ziyuan Wang, Genliang Zhu et al. | 2026-11-30 |
+| [Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer](http://arxiv.org/abs/2611.41870v1) | Engin Deniz Alpman, Hüseyin Oktay Altun | 2026-11-30 |
+| [Security Fix Dynamics: the Case of the Linux Kernel](http://arxiv.org/abs/2611.41856v1) | Nicholas CL Beale | 2026-11-30 |
+| [Flowsh: An Information Flow-Controlled Shell for AI Agents](http://arxiv.org/abs/2611.41839v1) | Juhee Kim, Leon Trampert et al. | 2026-11-30 |
+| [Prism Tables: Improving Time-Memory Tradeoffs for Function Inversion](http://arxiv.org/abs/2611.41810v1) | Moni Naor, Michael Sieradzki | 2026-11-30 |
+| [Verifying $\varepsilon$-Differential Privacy Bit by Bit](http://arxiv.org/abs/2611.41787v1) | Zachary Susag, Justin Hsu | 2026-11-30 |
+| [LLMs Leak Secrets Through Unrelated Outputs](http://arxiv.org/abs/2611.41785v1) | Kayshav Bhardwaj, Yigitcan Kaya et al. | 2026-11-30 |
+| [Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation](http://arxiv.org/abs/2611.41714v1) | Hisham Ali, Vasileios Mavroeidis et al. | 2026-11-30 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
