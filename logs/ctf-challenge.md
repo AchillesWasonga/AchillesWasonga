@@ -1,20 +1,20 @@
-# CTF Challenge of the Day — 2026-12-01
+# CTF Challenge of the Day — 2026-12-02
 
-> Auto-fetched daily from CTFtime · Last updated: 09:07 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
 
-## [niteCTF 2026](https://nitectf.cryptonitemit.in/)
+## [Human vs Machine 01](https://ctf.openpandora.tech/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 59.0 |
-| Organizer | Cryptonite |
-| Start | 2026-12-11 |
-| End | 2026-12-13 |
+| Weight | 0.0 |
+| Organizer | Little Hot Peppers |
+| Start | 2026-12-05 |
+| End | 2026-12-07 |
 
 ### Description
 
-niteCTF, hosted by Cryptonite, is designed to help students explore new & diverse areas of cybersecurity while providing a platform for experienced players to sharpen their skills. The CTF features a wide range of challenges spanning multiple domains including Hardware Security, Cryptography, Web Ex...
+OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, misc and OSINT. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
