@@ -1,22 +1,21 @@
-# Uptime Monitor — 2026-12-02
+# Uptime Monitor — 2026-12-03
 
-> Auto-checked daily · Last updated: 10:06 UTC
+> Auto-checked daily · Last updated: 10:07 UTC
 
 | Site | Status | HTTP | Latency |
 |------|--------|------|---------|
-| [wasonga.com](https://wasonga.com) | UP | 200 | 414ms |
-| [campdevoices.org](https://campdevoices.org) | UP | 200 | 304ms |
-| [motorsportsplug.com](https://www.motorsportsplug.com/) | UP | 200 | 393ms |
-| [kimtailangat.com](https://www.kimtailangat.com/) | UP | 200 | 413ms |
-| [draimo.com](https://www.draimo.com/) | UP | 200 | 847ms |
-| [kirrosec.com](https://kirrosec.com) | UP | 200 | 1821ms |
-| [theoverallshow.com](https://theoverallshow.com) | UP | 200 | 238ms |
+| [wasonga.com](https://wasonga.com) | UP | 200 | 382ms |
+| [campdevoices.org](https://campdevoices.org) | UP | 200 | 223ms |
+| [motorsportsplug.com](https://www.motorsportsplug.com/) | UP | 200 | 380ms |
+| [kimtailangat.com](https://www.kimtailangat.com/) | UP | 200 | 368ms |
+| [draimo.com](https://www.draimo.com/) | UP | 200 | 3721ms |
+| [kirrosec.com](https://kirrosec.com) | UP | 200 | 149ms |
+| [theoverallshow.com](https://theoverallshow.com) | UP | 200 | 203ms |
 
 ## History
 
 | Date | wasonga.com | campdevoices.org | motorsportsplug.com | kimtailangat.com | draimo.com | kirrosec.com | theoverallshow.com |
 |------|-------------|------------------|---------------------|------------------|------------|--------------|--------------------|
-| 2026-11-03 | UP | UP | UP | UP | UP | UP | UP |
 | 2026-11-04 | UP | UP | UP | UP | UP | UP | UP |
 | 2026-11-05 | UP | UP | UP | UP | UP | UP | UP |
 | 2026-11-06 | UP | UP | UP | UP | UP | UP | UP |
@@ -46,6 +45,7 @@
 | 2026-11-30 | UP | UP | UP | UP | UP | UP | UP |
 | 2026-12-01 | UP | UP | UP | UP | UP | UP | UP |
 | 2026-12-02 | UP | UP | UP | UP | UP | UP | UP |
+| 2026-12-03 | UP | UP | UP | UP | UP | UP | UP |
 
 ---
 *Monitored by webstyr-bot · checks run daily at 10:00 UTC*
