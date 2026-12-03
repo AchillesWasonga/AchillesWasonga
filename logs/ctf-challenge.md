@@ -1,20 +1,20 @@
-# CTF Challenge of the Day — 2026-12-02
+# CTF Challenge of the Day — 2026-12-03
 
 > Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
 
-## [Human vs Machine 01](https://ctf.openpandora.tech/)
+## [bi0sCTF 2026](https://ctf.bi0s.in/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 0.0 |
-| Organizer | Little Hot Peppers |
+| Weight | 79.51 |
+| Organizer | bi0s |
 | Start | 2026-12-05 |
-| End | 2026-12-07 |
+| End | 2026-12-06 |
 
 ### Description
 
-OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, misc and OSINT. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its...
+Team bi0s invites you to our prestigious bi0sCTF 2026, a premier hacking event designed for hackers of all generations. We are dedicated to crafting challenges that incorporate the latest vulnerabilities, responsibly pushing the boundaries of innovation to ensure a delightful and enriching experienc...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
