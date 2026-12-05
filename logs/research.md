@@ -1,4 +1,4 @@
-# Security Research — 2026-12-04
+# Security Research — 2026-12-05
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:03 UTC
 
@@ -6,11 +6,14 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot) | 101 | 25 |
-| [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | 2737 | 1288 |
-| [Critical 21-year-old Linux flaw lets hackers bypass firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/) | 113 | 50 |
-| [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) | 467 | 432 |
-| [NSA Urging Rapid Transition to Post-Quantum Cryptography](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) | 4 | 1 |
+| [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) | 906 | 620 |
+| [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html) | 100 | 10 |
+| [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) | 370 | 217 |
+| [C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64) | 121 | 46 |
+| [Tailscale: Post-Quantum Cryptography](https://tailscale.com/docs/concepts/post-quantum-cryptography) | 4 | 0 |
+| [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | 2765 | 1296 |
+| [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot) | 149 | 50 |
+| [Rust, Post-Quantum Cryptography, and You](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/) | 4 | 0 |
 
 ## arXiv · Latest Papers (cs.CR)
 
