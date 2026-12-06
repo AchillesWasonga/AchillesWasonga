@@ -1,20 +1,22 @@
-# CTF Challenge of the Day — 2026-12-05
+# CTF Challenge of the Day — 2026-12-06
 
 > Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
 
-## [Human vs Machine 01](https://ctf.openpandora.tech/)
+## [Securinets CTF Finals 2026](https://ctf.securinets.tn/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
 | Weight | 0.0 |
-| Organizer | Little Hot Peppers |
-| Start | 2026-12-05 |
-| End | 2026-12-07 |
+| Organizer | Securinets |
+| Start | 2026-12-19 |
+| End | 2026-12-20 |
 
 ### Description
 
-OpenPandora Arena's first public event. Story-driven jeopardy challenges built from real CTF war stories — crypto, forensics, reversing, web, pwn and misc. Teams of up to 6. New players welcome. Teams play at three levels — pure human, human-led with AI help, and fully AI-run — each level with its o...
+Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026.
+
+20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
