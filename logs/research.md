@@ -1,19 +1,19 @@
-# Security Research — 2026-12-05
+# Security Research — 2026-12-06
 
-> Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:03 UTC
+> Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
 ## Hacker News · Security & Hacking
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) | 906 | 620 |
-| [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html) | 100 | 10 |
-| [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) | 370 | 217 |
-| [C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64) | 121 | 46 |
-| [Tailscale: Post-Quantum Cryptography](https://tailscale.com/docs/concepts/post-quantum-cryptography) | 4 | 0 |
-| [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | 2765 | 1296 |
-| [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot) | 149 | 50 |
-| [Rust, Post-Quantum Cryptography, and You](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/) | 4 | 0 |
+| [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | 1119 | 749 |
+| [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812) | 19 | 7 |
+| [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 73 | 17 |
+| [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) | 213 | 36 |
+| [Handling dates and times in SQL queries with PostgreSQL](https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql) | 3 | 1 |
+| [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/) | 208 | 138 |
+| [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442) | 141 | 52 |
+| [Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink](https://www.phoronix.com/news/Vino-Driver-Redacted-Back) | 32 | 1 |
 
 ## arXiv · Latest Papers (cs.CR)
 
