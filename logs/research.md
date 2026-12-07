@@ -1,32 +1,32 @@
-# Security Research — 2026-12-06
+# Security Research — 2026-12-07
 
-> Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
+> Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:03 UTC
 
 ## Hacker News · Security & Hacking
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | 1119 | 749 |
-| [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812) | 19 | 7 |
-| [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 73 | 17 |
-| [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) | 213 | 36 |
-| [Handling dates and times in SQL queries with PostgreSQL](https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql) | 3 | 1 |
-| [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/) | 208 | 138 |
-| [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442) | 141 | 52 |
-| [Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink](https://www.phoronix.com/news/Vino-Driver-Redacted-Back) | 32 | 1 |
+| [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | 338 | 340 |
+| [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 980 | 316 |
+| [Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network) | 105 | 19 |
+| [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | 1233 | 826 |
+| [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/) | 274 | 161 |
+| [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 110 | 34 |
+| [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442) | 153 | 71 |
+| [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/) | 10 | 0 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [Fewer Guesses, Expensive Guesses: The Practical Impact of Grover's Algorithm on Password Cracking](http://arxiv.org/abs/2612.06234v1) | Cillian Vickers-Hayes, Hannah McAleese et al. | 2026-12-03 |
-| [Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem](http://arxiv.org/abs/2612.06198v1) | Alper Cakan, Dakshita Khurana et al. | 2026-12-03 |
-| [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](http://arxiv.org/abs/2612.06137v1) | Tiancheng Zhu, Mingjie Chen et al. | 2026-12-03 |
-| [Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs](http://arxiv.org/abs/2612.06132v1) | Siddharth Jayashankar, Michael B. Sullivan et al. | 2026-12-03 |
-| [PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?](http://arxiv.org/abs/2612.06106v1) | Krishna Upadhyay, Daniel Liu et al. | 2026-12-03 |
-| [Improved quantum algorithm for factoring integers with Jacobi symbol](http://arxiv.org/abs/2612.06046v1) | Priyanka Mukhopadhyay, Patrick Rall et al. | 2026-12-03 |
-| [Not Affected, Says Who? An Empirical Study of the Transparency and Verifiability of Vulnerability Exploitability eXchange (VEX) Claims](http://arxiv.org/abs/2612.06042v1) | Naveen Babu Narayanan Nair | 2026-12-03 |
-| [Compositional Symbolic Reasoning for Diffie--Hellman Group Operations](http://arxiv.org/abs/2612.06040v1) | Eloise Christian, Lyx Huston et al. | 2026-12-03 |
+| [What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications](http://arxiv.org/abs/2612.07974v1) | Ayush Daga, Laraib Asif et al. | 2026-12-04 |
+| [PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](http://arxiv.org/abs/2612.07943v1) | Raphaël Couronné, Nicolas Berkouk et al. | 2026-12-04 |
+| [Debiasing Functions of Multiple Private Statistics in Postprocessing](http://arxiv.org/abs/2612.07928v1) | Elbert Du, Brian Finley et al. | 2026-12-04 |
+| [Nonlocal Sampling Games and Classical Verification of Quantum Sampling](http://arxiv.org/abs/2612.07873v1) | Alexander Kulpe, Giulio Malavolta et al. | 2026-12-04 |
+| [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](http://arxiv.org/abs/2612.07857v1) | Faouzi El Yagoubi, Alejandro Quintero et al. | 2026-12-04 |
+| [Algebraic Modeling and Verification of Anomalous Machine-Code Execution](http://arxiv.org/abs/2612.07699v1) | Oleksandr Mostovyi | 2026-12-04 |
+| [Short Signature-Free Transactions in Byzantine Consensus](http://arxiv.org/abs/2612.07696v1) | Patrick O'Grady, Guru-Vamsi Policharla | 2026-12-04 |
+| ["The Secret Is in the Sauce": Partitioning Agent Skills to Protect Core Logic](http://arxiv.org/abs/2612.07652v1) | Qianli Wang, Huayong Wan et al. | 2026-12-04 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
