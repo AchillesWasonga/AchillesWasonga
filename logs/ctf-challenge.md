@@ -1,6 +1,6 @@
-# CTF Challenge of the Day — 2026-12-06
+# CTF Challenge of the Day — 2026-12-07
 
-> Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
 
 ## [Securinets CTF Finals 2026](https://ctf.securinets.tn/)
 
