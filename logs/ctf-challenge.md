@@ -1,22 +1,24 @@
-# CTF Challenge of the Day — 2026-12-07
+# CTF Challenge of the Day — 2026-12-08
 
-> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:05 UTC
 
-## [Securinets CTF Finals 2026](https://ctf.securinets.tn/)
+## [L3m0n CTF 2026 (Finals)](https://l3m0nctf.xyz/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
 | Weight | 0.0 |
-| Organizer | Securinets |
-| Start | 2026-12-19 |
-| End | 2026-12-20 |
+| Organizer | L3m0n CTF |
+| Start | 2026-12-12 |
+| End | 2026-12-13 |
 
 ### Description
 
-Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026.
+TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to "L3m0n CTF 2026", our annual flagship Capture The Flag competition!
 
-20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the...
+- Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more.
+
+- Top teams have been invited to the on-campus finals at Coimbatore to be held f...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
