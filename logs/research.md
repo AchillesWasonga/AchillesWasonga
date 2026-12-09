@@ -1,4 +1,4 @@
-# Security Research — 2026-12-08
+# Security Research — 2026-12-09
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:03 UTC
 
@@ -6,27 +6,26 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) | 217 | 38 |
-| [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) | 556 | 149 |
-| [4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++](https://browsesafe.perplexity.ai/leaderboard/) | 5 | 1 |
-| [Ask HN: Were you notified by DoorDash about its 274M-account data breach?](https://news.ycombinator.com/item?id=50795410) | 560 | 163 |
-| [Modern cryptography is fast; stop using C and Assembly](https://kerkour.com/rust-fast-cryptography) | 5 | 2 |
-| [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 1115 | 350 |
-| [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | 475 | 498 |
-| [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | 1250 | 832 |
+| [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) | 358 | 144 |
+| [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) | 386 | 341 |
+| [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/) | 58 | 17 |
+| [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) | 322 | 59 |
+| [Australia Post hacked, data of 5M customers accessed](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html) | 169 | 84 |
+| [Anthropic bans using Claude chatbot to crack encryption systems](https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption) | 13 | 1 |
+| [Vagueposting is fueling encryption panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/) | 95 | 53 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack](http://arxiv.org/abs/2612.11681v1) | Md Nabi Newaz Khan, Yu Bi | 2026-12-07 |
-| [Exact Prefix Counts and Conditional Collision Costs for 39-Step SHA-256](http://arxiv.org/abs/2612.11613v1) | Sebastian R. Wain | 2026-12-07 |
-| [Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026](http://arxiv.org/abs/2612.11607v1) | Xavier Bellekens | 2026-12-07 |
-| [Obfuscation as the Next Stage of Prompt Injections](http://arxiv.org/abs/2612.11588v1) | Andrei Baroian, Jie Zhang et al. | 2026-12-07 |
-| [End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference](http://arxiv.org/abs/2612.11503v1) | Jianqiao Mo, Alhad Daftardar et al. | 2026-12-07 |
-| [One Character at a Time: Frustratingly Simple and Cost-Efficient Black-Box Model Equality Testing](http://arxiv.org/abs/2612.11470v1) | Jiahao Zhang, Yicheng Peng et al. | 2026-12-07 |
-| [From Cyber Compromise to Enterprise Consequence: An Integrative Review and Research Agenda for Cyberattack Impact Forecasting](http://arxiv.org/abs/2612.11468v1) | Sahibjot Chandla, Tahereh Hasani | 2026-12-07 |
-| [Syntheto: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search](http://arxiv.org/abs/2612.11466v1) | Anamika Lochab, Sheshera Mysore et al. | 2026-12-07 |
+| [ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation](http://arxiv.org/abs/2612.13651v1) | Zhijie Liu, Xinyou Huang et al. | 2026-12-08 |
+| [Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2](http://arxiv.org/abs/2612.13614v1) | Umair Mehmood Imam | 2026-12-08 |
+| [Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency](http://arxiv.org/abs/2612.13578v1) | Gianluca De Stefano, Aleksei Stafeev et al. | 2026-12-08 |
+| [PBKDF2 Inherits HMAC Key Collisions](http://arxiv.org/abs/2612.13554v1) | Milan Broz | 2026-12-08 |
+| [Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC](http://arxiv.org/abs/2612.13458v1) | Yiyi Wang, Xinming Xu et al. | 2026-12-08 |
+| [One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents](http://arxiv.org/abs/2612.13381v1) | Hao Sui, Xiaojun Jia et al. | 2026-12-08 |
+| [KeyholeBench: Reducing Evaluation Awareness with Least Privilege](http://arxiv.org/abs/2612.13308v1) | Jason Kao | 2026-12-08 |
+| [UPPIT: Unlinkable Single Sign-On with Pairwise Pseudonyms and Threshold Support](http://arxiv.org/abs/2612.13248v1) | Kevin Röbert, Janik Noel Schug et al. | 2026-12-08 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
