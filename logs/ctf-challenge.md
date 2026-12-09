@@ -1,24 +1,25 @@
-# CTF Challenge of the Day — 2026-12-08
+# CTF Challenge of the Day — 2026-12-09
 
-> Auto-fetched daily from CTFtime · Last updated: 09:05 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
 
-## [L3m0n CTF 2026 (Finals)](https://l3m0nctf.xyz/)
+## [OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 0.0 |
-| Organizer | L3m0n CTF |
+| Weight | 0 |
+| Organizer | OteriHack |
 | Start | 2026-12-12 |
-| End | 2026-12-13 |
+| End | 2026-12-12 |
 
 ### Description
 
-TIFAC-CORE, Amrita Vishwa Vidyapeetham, Coimbatore, invites you to "L3m0n CTF 2026", our annual flagship Capture The Flag competition!
+# OTERIA Cyber ​​Cup #4
 
-- Challenges across Web, Pwn, Cryptography, AI/LLM, Forensics, OSINT and more.
+Rejoignez-nous le 12 décembre 2026 pour la quatrième édition de l'OTERIA Cyber ​​Cup, une compétition de type « Capture The Flag » (CTF) destinée aux étudiants, organisée par l'OTERIA Cyber ​​School à Gennevilliers, en France.
 
-- Top teams have been invited to the on-campus finals at Coimbatore to be held f...
+Détails de l'événement
+- Date : 12 décembr...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
