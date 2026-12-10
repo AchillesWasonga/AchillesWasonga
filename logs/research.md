@@ -1,4 +1,4 @@
-# Security Research — 2026-12-09
+# Security Research — 2026-12-10
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:03 UTC
 
@@ -6,26 +6,27 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) | 358 | 144 |
-| [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) | 386 | 341 |
-| [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/) | 58 | 17 |
-| [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) | 322 | 59 |
-| [Australia Post hacked, data of 5M customers accessed](https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html) | 169 | 84 |
-| [Anthropic bans using Claude chatbot to crack encryption systems](https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption) | 13 | 1 |
-| [Vagueposting is fueling encryption panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/) | 95 | 53 |
+| [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290) | 184 | 39 |
+| [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) | 252 | 100 |
+| [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) | 183 | 77 |
+| [Quantum attacks on ECC within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694) | 165 | 188 |
+| [Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/) | 123 | 43 |
+| [Ed448 – Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/) | 148 | 77 |
+| [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) | 499 | 207 |
+| [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) | 342 | 60 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation](http://arxiv.org/abs/2612.13651v1) | Zhijie Liu, Xinyou Huang et al. | 2026-12-08 |
-| [Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2](http://arxiv.org/abs/2612.13614v1) | Umair Mehmood Imam | 2026-12-08 |
-| [Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency](http://arxiv.org/abs/2612.13578v1) | Gianluca De Stefano, Aleksei Stafeev et al. | 2026-12-08 |
-| [PBKDF2 Inherits HMAC Key Collisions](http://arxiv.org/abs/2612.13554v1) | Milan Broz | 2026-12-08 |
-| [Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC](http://arxiv.org/abs/2612.13458v1) | Yiyi Wang, Xinming Xu et al. | 2026-12-08 |
-| [One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents](http://arxiv.org/abs/2612.13381v1) | Hao Sui, Xiaojun Jia et al. | 2026-12-08 |
-| [KeyholeBench: Reducing Evaluation Awareness with Least Privilege](http://arxiv.org/abs/2612.13308v1) | Jason Kao | 2026-12-08 |
-| [UPPIT: Unlinkable Single Sign-On with Pairwise Pseudonyms and Threshold Support](http://arxiv.org/abs/2612.13248v1) | Kevin Röbert, Janik Noel Schug et al. | 2026-12-08 |
+| [Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC](http://arxiv.org/abs/2612.15483v1) | Marshall Ball, Vladimir Podolskii et al. | 2026-12-09 |
+| [Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation](http://arxiv.org/abs/2612.15436v1) | Tahereh Hasani | 2026-12-09 |
+| [Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis](http://arxiv.org/abs/2612.15408v1) | Adalynn Martinez, Usman Rauf et al. | 2026-12-09 |
+| [How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition](http://arxiv.org/abs/2612.15384v1) | Yash Sukhdeve, Ajan Ahmed et al. | 2026-12-09 |
+| [DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](http://arxiv.org/abs/2612.15364v1) | Renugadevi N, Vignesh Kumar Kembu et al. | 2026-12-09 |
+| [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](http://arxiv.org/abs/2612.15320v1) | Amir Mukeri, Ramesh Dhanalakota et al. | 2026-12-09 |
+| [How blind is blind review? Evaluating techniques for deanonymizing reviews](http://arxiv.org/abs/2612.15282v1) | Anna Gerchanovsky, Michael K. Reiter | 2026-12-09 |
+| [Authorizing Agent Tool Calls on Clean Model State](http://arxiv.org/abs/2612.15274v1) | Xu Zheng, Shouwei Gao et al. | 2026-12-09 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
