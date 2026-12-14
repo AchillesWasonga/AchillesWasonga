@@ -1,6 +1,6 @@
-# CTF Challenge of the Day — 2026-12-13
+# CTF Challenge of the Day — 2026-12-14
 
-> Auto-fetched daily from CTFtime · Last updated: 09:05 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:07 UTC
 
 ## [Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)
 
