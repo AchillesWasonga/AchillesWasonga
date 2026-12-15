@@ -1,23 +1,22 @@
-# CTF Challenge of the Day — 2026-12-14
+# CTF Challenge of the Day — 2026-12-15
 
-> Auto-fetched daily from CTFtime · Last updated: 09:07 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
 
-## [Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)
+## [Securinets CTF Finals 2026](https://ctf.securinets.tn/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
 | Weight | 0.0 |
-| Organizer | OffSec UAE Chapter |
-| Start | 2026-12-18 |
-| End | 2026-12-18 |
+| Organizer | Securinets |
+| Start | 2026-12-19 |
+| End | 2026-12-20 |
 
 ### Description
 
-Root the Night is a two-hour, on-site team CTF hosted by the OffSec UAE Chapter as part of our community night in Dubai. It is open to all skill levels, whether you're working toward your first OffSec certification or already have a few.
+Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026.
 
-Format
-Teams of up to 3 members get five boot2root machine...
+20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
