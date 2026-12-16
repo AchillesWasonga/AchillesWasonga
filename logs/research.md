@@ -1,4 +1,4 @@
-# Security Research — 2026-12-15
+# Security Research — 2026-12-16
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:03 UTC
 
@@ -6,22 +6,27 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/) | 318 | 125 |
-| [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) | 122 | 20 |
-| [Cryptography for normies – A brief primer on keys, tactics, and threats](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai) | 102 | 32 |
+| [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | 2227 | 1105 |
+| [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | 242 | 162 |
+| [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/) | 6 | 1 |
+| [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) | 138 | 70 |
+| [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt) | 17 | 6 |
+| [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) | 444 | 160 |
+| [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html) | 187 | 127 |
+| [Reverse Engineering an USB mouse (2024)](https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/) | 41 | 11 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [Under the Streetlight: Comparing Security Research Attention with Exploitation Records](http://arxiv.org/abs/2612.22662v1) | Sidnei Barbieri, Ágney Lopes Roth Ferraz | 2026-12-14 |
-| [SUSTAIN-ATT&CK: Multimodal Technique Attribution under Restricted Log Access](http://arxiv.org/abs/2612.22565v1) | Yang Chen, Rasheed Hussain et al. | 2026-12-14 |
-| [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](http://arxiv.org/abs/2612.22551v1) | Anton Sokolov | 2026-12-14 |
-| [VSGuard: Catching Malicious IDE Extensions via Causal Provenance and Virtual-Time Detonation](http://arxiv.org/abs/2612.22547v1) | Minh-Tien Truong, Ngoc-Trung Ho et al. | 2026-12-14 |
-| [On the Limitations of Client-Side Backdoor Defenses in Federated Learning](http://arxiv.org/abs/2612.22543v1) | Simon Lachnit, Tim Niklas Gruel et al. | 2026-12-14 |
-| [Optimal Authentication Against Budgeted Attacks](http://arxiv.org/abs/2612.22537v1) | Marwa Mouallem, Ittai Abraham et al. | 2026-12-14 |
-| [Attribute-Based Zero Trust Authorization With Per-Message Policies for MQTT-Based Aircraft Cabin IoT](http://arxiv.org/abs/2612.22477v1) | Niklas Kuse, Gustavo de Carvalho Bertoli et al. | 2026-12-14 |
-| [BOLT-KV: Rethinking KV Movement in Confidential LLM Serving](http://arxiv.org/abs/2612.22447v1) | Tsubasa Takahashi, Shumpei Shiina et al. | 2026-12-14 |
+| [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](http://arxiv.org/abs/2612.25038v1) | Shovan Roy, Lopamudra Praharaj et al. | 2026-12-15 |
+| [Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation](http://arxiv.org/abs/2612.24947v1) | Jiandong Jin, Xiao Han et al. | 2026-12-15 |
+| [Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies](http://arxiv.org/abs/2612.24760v1) | Suhyeon Lee | 2026-12-15 |
+| [Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts](http://arxiv.org/abs/2612.24715v1) | Abdulazeez Mohammed, Narin Bilal et al. | 2026-12-15 |
+| [A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification](http://arxiv.org/abs/2612.24681v1) | Brian Yim Tam, Talgar Bayan et al. | 2026-12-15 |
+| [An ECG-based Biometric Authentication System using Deep Learning](http://arxiv.org/abs/2612.24620v1) | Peter Paul Oketta, Michael Ssengendo et al. | 2026-12-15 |
+| [ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge](http://arxiv.org/abs/2612.24596v1) | Sirui Shen, Emily Yu et al. | 2026-12-15 |
+| [Securing Private 5G: Subscriber-Attributed Threat Detection and Response in Public Network Integrated Non-Public Networks](http://arxiv.org/abs/2612.24592v1) |  Rahul, Ayush Kant et al. | 2026-12-15 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
