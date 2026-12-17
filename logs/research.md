@@ -1,32 +1,32 @@
-# Security Research — 2026-12-16
+# Security Research — 2026-12-17
 
-> Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:03 UTC
+> Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
 ## Hacker News · Security & Hacking
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | 2227 | 1105 |
-| [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | 242 | 162 |
-| [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/) | 6 | 1 |
-| [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) | 138 | 70 |
-| [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt) | 17 | 6 |
-| [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) | 444 | 160 |
-| [Owl attacks persist outside Boston, despite capture of top suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html) | 187 | 127 |
-| [Reverse Engineering an USB mouse (2024)](https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/) | 41 | 11 |
+| [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) | 448 | 167 |
+| [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620) | 22 | 26 |
+| [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) | 198 | 41 |
+| [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) | 372 | 91 |
+| [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) | 506 | 376 |
+| [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | 2496 | 1264 |
+| [PGPony: Real PGP encryption, in your pocket](https://pgpony.app/) | 42 | 16 |
+| [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) | 506 | 293 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](http://arxiv.org/abs/2612.25038v1) | Shovan Roy, Lopamudra Praharaj et al. | 2026-12-15 |
-| [Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks, Detection, and Investigation](http://arxiv.org/abs/2612.24947v1) | Jiandong Jin, Xiao Han et al. | 2026-12-15 |
-| [Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies](http://arxiv.org/abs/2612.24760v1) | Suhyeon Lee | 2026-12-15 |
-| [Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts](http://arxiv.org/abs/2612.24715v1) | Abdulazeez Mohammed, Narin Bilal et al. | 2026-12-15 |
-| [A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification](http://arxiv.org/abs/2612.24681v1) | Brian Yim Tam, Talgar Bayan et al. | 2026-12-15 |
-| [An ECG-based Biometric Authentication System using Deep Learning](http://arxiv.org/abs/2612.24620v1) | Peter Paul Oketta, Michael Ssengendo et al. | 2026-12-15 |
-| [ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge](http://arxiv.org/abs/2612.24596v1) | Sirui Shen, Emily Yu et al. | 2026-12-15 |
-| [Securing Private 5G: Subscriber-Attributed Threat Detection and Response in Public Network Integrated Non-Public Networks](http://arxiv.org/abs/2612.24592v1) |  Rahul, Ayush Kant et al. | 2026-12-15 |
+| [The Synchronic Web: Version 2](http://arxiv.org/abs/2612.27152v1) | Thien-Nam Dinh, Nicholas Pattengale et al. | 2026-12-16 |
+| [PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking](http://arxiv.org/abs/2612.27116v1) | Yupeng Qiu, Han Fang et al. | 2026-12-16 |
+| [CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents](http://arxiv.org/abs/2612.27096v1) | Giovanni Dettori, Matteo Boffa et al. | 2026-12-16 |
+| [When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI](http://arxiv.org/abs/2612.27093v1) | Andrew T. Cadotte | 2026-12-16 |
+| [Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026](http://arxiv.org/abs/2612.26891v1) | Saurabh Kumar, Marisha Sahay | 2026-12-16 |
+| [Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents](http://arxiv.org/abs/2612.26858v1) | Titus Buckworth, Yulia Volkova et al. | 2026-12-16 |
+| [Malicious Thoughts: Compiling Malware into Language Models without Training](http://arxiv.org/abs/2612.26854v1) | William Fleshman, Joseph Lucas | 2026-12-16 |
+| [Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli](http://arxiv.org/abs/2612.26821v1) | Yinshuai Li, Jinyan Xu et al. | 2026-12-16 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
