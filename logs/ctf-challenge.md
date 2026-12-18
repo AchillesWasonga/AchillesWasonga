@@ -1,22 +1,32 @@
-# CTF Challenge of the Day — 2026-12-17
+# CTF Challenge of the Day — 2026-12-18
 
 > Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
 
-## [Securinets CTF Finals 2026](https://ctf.securinets.tn/)
+## [BackdoorCTF 2026](https://backdoor.infoseciitr.in/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 0.0 |
-| Organizer | Securinets |
+| Weight | 77.38 |
+| Organizer | InfoSecIITR |
 | Start | 2026-12-19 |
 | End | 2026-12-20 |
 
 ### Description
 
-Securinets CTF Finals 2026 is the on-site final of Securinets CTF, organized by Securinets INSAT, Tunisia's first cybersecurity association (founded in 2003). It takes place at INSAT, Tunis, on December 19–20, 2026.
+BackdoorCTF is the flagship event of InfoSecIITR.
 
-20 teams of 4 players qualified from Securinets CTF Quals 2026: the top 10 of the...
+Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc
+
+Discord invite for the competition is https://discord.gg/TFJRFCuE83
+
+Supported by our Sponsors:
+
+<b>Diamond Sponsor:
+- Exabite</b> (https://exabite.ai/)
+
+Platinum Sponsors:
+...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
