@@ -1,4 +1,4 @@
-# Security Research — 2026-12-18
+# Security Research — 2026-12-19
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
@@ -6,13 +6,11 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | 384 | 114 |
-| [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) | 245 | 107 |
-| [Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement](https://arxiv.org/abs/2611.29513) | 18 | 2 |
-| [0prompt – Automated red-teaming, prompt injection, for LLM endpoints](https://github.com/12123124/0prompt) | 11 | 1 |
-| [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) | 654 | 287 |
-| [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) | 2511 | 1281 |
-| [Show HN: Dotplane, SQL editor with built-in data analysis](https://dotplane.ai/app) | 12 | 10 |
+| [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) | 280 | 111 |
+| [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) | 471 | 89 |
+| [An attack with explosive drones in Colombia on Tuesday left more than 50 injured](https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/) | 88 | 125 |
+| [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) | 256 | 115 |
+| [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | 471 | 149 |
 
 ## arXiv · Latest Papers (cs.CR)
 
