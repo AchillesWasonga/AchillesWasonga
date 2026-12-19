@@ -1,32 +1,24 @@
-# CTF Challenge of the Day — 2026-12-18
+# CTF Challenge of the Day — 2026-12-19
 
-> Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:03 UTC
 
-## [BackdoorCTF 2026](https://backdoor.infoseciitr.in/)
+## [pothloe CTF 2026](https://pothloe.cc/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 77.38 |
-| Organizer | InfoSecIITR |
-| Start | 2026-12-19 |
-| End | 2026-12-20 |
+| Weight | 0.0 |
+| Organizer | pothloe cft |
+| Start | 2026-12-27 |
+| End | 2026-12-29 |
 
 ### Description
 
-BackdoorCTF is the flagship event of InfoSecIITR.
+TODO
 
-Categories will include Pwn, Rev, Web, Crypto, Forensics, Misc
+---
 
-Discord invite for the competition is https://discord.gg/TFJRFCuE83
-
-Supported by our Sponsors:
-
-<b>Diamond Sponsor:
-- Exabite</b> (https://exabite.ai/)
-
-Platinum Sponsors:
-...
+Infra sponsored by goo.gle/ctfsponsorship
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
