@@ -1,4 +1,4 @@
-# Security Research — 2026-12-19
+# Security Research — 2026-12-20
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
@@ -6,11 +6,14 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) | 280 | 111 |
-| [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) | 471 | 89 |
-| [An attack with explosive drones in Colombia on Tuesday left more than 50 injured](https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/) | 88 | 125 |
-| [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp) | 256 | 115 |
-| [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) | 471 | 149 |
+| [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | 2479 | 836 |
+| [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | 380 | 347 |
+| [Evan Czaplicki: Dragging SQL into the '90s [video]](https://www.youtube.com/watch?v=O9XRIgwDbMw) | 43 | 2 |
+| [Linux in the Land of LLMs [video]](https://www.youtube.com/watch?v=YGoV73qx12c) | 81 | 11 |
+| [Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy) | 83 | 9 |
+| [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation) | 37 | 3 |
+| [Linux Kernel contributor claims hack of his phone by state hackers](https://lwn.net/Articles/1105942/) | 49 | 22 |
+| [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) | 352 | 134 |
 
 ## arXiv · Latest Papers (cs.CR)
 
