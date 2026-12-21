@@ -1,27 +1,26 @@
-# CTF Challenge of the Day — 2026-12-20
+# CTF Challenge of the Day — 2026-12-21
 
-> Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
 
-## [AutoReply CTF 2026](https://autoreplypro.xyz/)
+## [idktheCTF 2026](http://ctf.idktheflag.sh/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 0 |
-| Organizer | Auto Reply |
-| Start | 2026-12-28 |
-| End | 2026-12-29 |
+| Weight | 0.0 |
+| Organizer | idktheflag |
+| Start | 2026-12-26 |
+| End | 2026-12-28 |
 
 ### Description
 
-# AutoReply CTF 2026
+Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!
 
-AutoReply CTF is a 24 - hour Jeopardy-style cybersecurity competition designed to challenge participants' technical skills, creativity, and problem-solving abilities through a variety of engaging challenges.
+idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.
 
-**Challenge Categories:**
+OVER $39,800 IN ESTIMATED PRIZE VALUE!
 
-- Web Exploitation
-- Digital Forens...
+Com...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
