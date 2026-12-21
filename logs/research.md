@@ -1,4 +1,4 @@
-# Security Research — 2026-12-20
+# Security Research — 2026-12-21
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
@@ -6,27 +6,25 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | 2479 | 836 |
-| [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | 380 | 347 |
-| [Evan Czaplicki: Dragging SQL into the '90s [video]](https://www.youtube.com/watch?v=O9XRIgwDbMw) | 43 | 2 |
-| [Linux in the Land of LLMs [video]](https://www.youtube.com/watch?v=YGoV73qx12c) | 81 | 11 |
-| [Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy) | 83 | 9 |
-| [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation) | 37 | 3 |
-| [Linux Kernel contributor claims hack of his phone by state hackers](https://lwn.net/Articles/1105942/) | 49 | 22 |
-| [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) | 352 | 134 |
+| [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages) | 210 | 103 |
+| [Volvo sites hacked to serve iOS exploits](https://twitter.com/Scott_Helme/status/2134585459745366241) | 8 | 2 |
+| [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) | 565 | 209 |
+| [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) | 2897 | 951 |
+| [Bodyguards and burner phones: Euro defense firms step up security over RU threat](https://www.reuters.com/business/aerospace-defense/bodyguards-burner-phones-european-defense-firms-step-up-security-over-russia-2026-12-21/) | 3 | 0 |
+| [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) | 467 | 436 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](http://arxiv.org/abs/2612.29372v1) | Jun Yang | 2026-12-17 |
-| [Negotiation-Based Attacks on Language Model Agents](http://arxiv.org/abs/2612.29325v1) | Abhimanyu Hans, Octavian Suciu et al. | 2026-12-17 |
-| [Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden](http://arxiv.org/abs/2612.29300v1) | Adilet Metinov | 2026-12-17 |
-| [Privacy-Preserving Stream Joins](http://arxiv.org/abs/2612.29270v1) | Kajetan Maliszewski, Ioannis Demertzis et al. | 2026-12-17 |
-| [Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation](http://arxiv.org/abs/2612.29134v1) | Weizhao Jin, Tancrede Lepoint | 2026-12-17 |
-| [Playing with Fire: A Systematic Study of Infrastructure-as-Code Security and its Ecosystem](http://arxiv.org/abs/2612.29095v1) | Mojtaba Moazen, David Spielmann et al. | 2026-12-17 |
-| [Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection](http://arxiv.org/abs/2612.29076v1) | Wenxuan Li, Shuo Zhang et al. | 2026-12-17 |
-| [CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis](http://arxiv.org/abs/2612.29063v1) | Pengyuan Wang, Xutong Mu et al. | 2026-12-17 |
+| [4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)](http://arxiv.org/abs/2612.31358v1) | Ritam Bhaumik | 2026-12-18 |
+| [IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication](http://arxiv.org/abs/2612.31308v1) | Swagatika Sahoo, Hamidreza Fereidouni et al. | 2026-12-18 |
+| [Coverage Illusion: Measuring Android TLS Instrumentation Gaps](http://arxiv.org/abs/2612.31216v1) | Abhinav Saxena, Joel Reardon | 2026-12-18 |
+| [LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions](http://arxiv.org/abs/2612.31206v1) | Wesley H. Kwan, Fabiha Neaz et al. | 2026-12-18 |
+| [Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance](http://arxiv.org/abs/2612.31188v1) | Sabiyur Rahman Abdul Sathar | 2026-12-18 |
+| [Certified Taps: Private White-Box Monitoring for Agentic Supply Chains](http://arxiv.org/abs/2612.31144v1) | Mark Chen, Andrés Fábrega et al. | 2026-12-18 |
+| [Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters](http://arxiv.org/abs/2612.30999v1) | Chris Tava | 2026-12-18 |
+| [One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates](http://arxiv.org/abs/2612.30987v1) | Mengqi He, Xin Shen et al. | 2026-12-18 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
