@@ -1,6 +1,6 @@
-# CTF Challenge of the Day — 2026-12-21
+# CTF Challenge of the Day — 2026-12-22
 
-> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
 
 ## [idktheCTF 2026](http://ctf.idktheflag.sh/)
 
