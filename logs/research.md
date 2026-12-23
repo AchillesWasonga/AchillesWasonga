@@ -1,4 +1,4 @@
-# Security Research — 2026-12-22
+# Security Research — 2026-12-23
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
@@ -6,26 +6,23 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 690 | 177 |
-| [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) | 770 | 249 |
-| [LLMs Do Lossy Lookups](https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/) | 4 | 0 |
-| ["LLM-unassisted development for PostgreSQL is no longer viable"](https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20) | 5 | 0 |
-| [Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/) | 64 | 6 |
-| [UK's HMRC tax agency didn't announce hack of 8.5M people's details](https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo) | 7 | 1 |
-| [What if LLMs are a memorized encyclopedia wrapped around a tiny reasoning core?](https://twitter.com/shonuudle/status/2135200646123209096) | 3 | 2 |
+| [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) | 546 | 60 |
+| [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) | 461 | 115 |
+| [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 1711 | 515 |
+| [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/) | 170 | 88 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [Signals and Limits of Black-Box Text Watermark Detection](http://arxiv.org/abs/2612.35509v1) | Haonan Huang | 2026-12-21 |
-| [Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains](http://arxiv.org/abs/2612.35465v1) | Markus Jakobsson, Chanathip Namprempre et al. | 2026-12-21 |
-| [When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics](http://arxiv.org/abs/2612.35142v1) | Zeno Geradts | 2026-12-21 |
-| [MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models](http://arxiv.org/abs/2612.35017v1) | Haojie Wu, Tianshuo Cong | 2026-12-21 |
-| [Bounds on the girth of the Cayley graph and minimum collision length for Cayley hash functions based on matrices](http://arxiv.org/abs/2612.35008v1) | Alexander Demin, Alexey Ovchinnikov et al. | 2026-12-21 |
-| [Provably Fair Disappointment: You Still Didn't Win, but Now You Can Verify It](http://arxiv.org/abs/2612.34951v1) | Iyán Méndez Veiga | 2026-12-21 |
-| [Identity Leakage in Near-Infrared Eye Images for Driver Monitoring](http://arxiv.org/abs/2612.34888v1) | Goran Oreški | 2026-12-21 |
-| [FraudZero: Taxonomy-Guided Privacy-Preserving Aggregation for Cross-Institution Fraud Reporting](http://arxiv.org/abs/2612.34805v1) | William J. Buchanan, Jamie Gilchrist et al. | 2026-12-21 |
+| [Fast Quantum Algorithms for Collision Finding Require Exponential Memory](http://arxiv.org/abs/2612.37740v1) | Matthew Ding, Fangqi Dong et al. | 2026-12-22 |
+| [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1) | Zhiyang Chen, Fan Long et al. | 2026-12-22 |
+| [PurpAgent: Integrating Security Reasoning into Coding Agents](http://arxiv.org/abs/2612.37651v1) | Yifeng Ding, Zhe Wang et al. | 2026-12-22 |
+| [About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents](http://arxiv.org/abs/2612.37647v1) | Dimitri Staufer, Meira Gilbert et al. | 2026-12-22 |
+| [A Security Monitoring and Analysis Architecture for IoT](http://arxiv.org/abs/2612.37590v1) | Bernardo B. Zomer, Avelino F. Zorzo | 2026-12-22 |
+| [Architecture-Driven Medical Device Threat Modeling Using the Ten-Layer Rubric](http://arxiv.org/abs/2612.37489v1) | Jeffrey S. Chavis, Daniel P. Syed et al. | 2026-12-22 |
+| [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](http://arxiv.org/abs/2612.37432v1) | Mohaiminul Al Nahian, Adnan Siraj Rakin | 2026-12-22 |
+| [Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding](http://arxiv.org/abs/2612.37424v1) | Nicolás E. Díaz Ferreyra, Fatemeh Fard et al. | 2026-12-22 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
