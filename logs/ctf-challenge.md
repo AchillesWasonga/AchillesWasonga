@@ -1,26 +1,22 @@
-# CTF Challenge of the Day — 2026-12-22
+# CTF Challenge of the Day — 2026-12-23
 
 > Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
 
-## [idktheCTF 2026](http://ctf.idktheflag.sh/)
+## [BearcatCTF 2027](https://bearcatctf.io/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
 | Weight | 0.0 |
-| Organizer | idktheflag |
-| Start | 2026-12-26 |
-| End | 2026-12-28 |
+| Organizer | Cyber@UC |
+| Start | 2027-01-06 |
+| End | 2027-01-07 |
 
 ### Description
 
-Having had an EPIC run in 2026, idktheflag is proud to present our first CTF to wrap up the year!
+This is Cyber@UC's fourth year running this cybersecurity CTF competition and we are excited for what is planned this year. We have a range of challenges suitable for all skill levels. We encourage beginners as well as hardcore competitors to participate.
 
-idktheCTF 2026 is an international, online Jeopardy-style cybersecurity competition open to participants of all skill levels, with no team size limit.
-
-OVER $39,800 IN ESTIMATED PRIZE VALUE!
-
-Com...
+The event is held online, but you can cho...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
