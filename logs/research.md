@@ -1,4 +1,4 @@
-# Security Research — 2026-12-23
+# Security Research — 2026-12-24
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
@@ -6,23 +6,21 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) | 546 | 60 |
-| [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) | 461 | 115 |
-| [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 1711 | 515 |
-| [OpenWrt 25.12.7 fixes critical vulnerability](https://lwn.net/Articles/1115634/) | 170 | 88 |
+| [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) | 321 | 97 |
+| [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 1755 | 523 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [Fast Quantum Algorithms for Collision Finding Require Exponential Memory](http://arxiv.org/abs/2612.37740v1) | Matthew Ding, Fangqi Dong et al. | 2026-12-22 |
-| [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1) | Zhiyang Chen, Fan Long et al. | 2026-12-22 |
-| [PurpAgent: Integrating Security Reasoning into Coding Agents](http://arxiv.org/abs/2612.37651v1) | Yifeng Ding, Zhe Wang et al. | 2026-12-22 |
-| [About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents](http://arxiv.org/abs/2612.37647v1) | Dimitri Staufer, Meira Gilbert et al. | 2026-12-22 |
-| [A Security Monitoring and Analysis Architecture for IoT](http://arxiv.org/abs/2612.37590v1) | Bernardo B. Zomer, Avelino F. Zorzo | 2026-12-22 |
-| [Architecture-Driven Medical Device Threat Modeling Using the Ten-Layer Rubric](http://arxiv.org/abs/2612.37489v1) | Jeffrey S. Chavis, Daniel P. Syed et al. | 2026-12-22 |
-| [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](http://arxiv.org/abs/2612.37432v1) | Mohaiminul Al Nahian, Adnan Siraj Rakin | 2026-12-22 |
-| [Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding](http://arxiv.org/abs/2612.37424v1) | Nicolás E. Díaz Ferreyra, Fatemeh Fard et al. | 2026-12-22 |
+| [Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact](http://arxiv.org/abs/2612.39747v1) | Kamrul Hasan | 2026-12-23 |
+| [The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer](http://arxiv.org/abs/2612.39682v1) | Talal Ashraf Butt, Muhammad Iqbal | 2026-12-23 |
+| [Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques](http://arxiv.org/abs/2612.39540v1) | Guowei Ling, Peng Tang et al. | 2026-12-23 |
+| [How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows](http://arxiv.org/abs/2612.39463v1) | Nithin Malireddy, Ram Karthik | 2026-12-23 |
+| [With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay](http://arxiv.org/abs/2612.39364v1) | Mattia Tamiazzo, Tommaso Danieli et al. | 2026-12-23 |
+| [BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail](http://arxiv.org/abs/2612.39352v1) | Aravind S, Harsh Kasyap | 2026-12-23 |
+| [Beyond the Handshake: Unsupervised C2 Detection in TLS 1.3](http://arxiv.org/abs/2612.39344v1) | Elia Ziviani, Salvatore Manfredi et al. | 2026-12-23 |
+| [Average-Case Hardness of Planted $k$-XOR and $k$-SUM in AC$^0$ with Applications to Fine-Grained Cryptography](http://arxiv.org/abs/2612.39335v1) | Haoxing Lin | 2026-12-23 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
