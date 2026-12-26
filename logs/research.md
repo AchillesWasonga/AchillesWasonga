@@ -1,4 +1,4 @@
-# Security Research — 2026-12-25
+# Security Research — 2026-12-26
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
@@ -6,10 +6,14 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey) | 24 | 1 |
-| [LLMs love explaining my own work to me](https://www.mattkeeter.com/blog/2026-12-24-recruiters/) | 15 | 5 |
-| [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 1763 | 524 |
-| [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) | 336 | 108 |
+| [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) | 62 | 51 |
+| [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) | 204 | 126 |
+| [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) | 251 | 175 |
+| [Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386) | 117 | 95 |
+| [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft/) | 291 | 114 |
+| [Goodbye, Indie Hacking](https://www.coryzue.com/writing/the-end-of-an-era/) | 99 | 72 |
+| [Ask HN: How to use left over tokens of LLM subscriptions](https://news.ycombinator.com/item?id=51053043) | 34 | 25 |
+| [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) | 74 | 14 |
 
 ## arXiv · Latest Papers (cs.CR)
 
