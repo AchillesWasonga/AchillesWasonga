@@ -1,22 +1,20 @@
-# CTF Challenge of the Day — 2026-12-26
+# CTF Challenge of the Day — 2026-12-27
 
-> Auto-fetched daily from CTFtime · Last updated: 09:03 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
 
-## [Black Owl 2027 - Parcours initié](https://blackowl.fr/)
+## [UofTCTF 2027](https://ctf.uoftctf.org/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 0.0 |
-| Organizer | PolyBreach |
-| Start | 2027-01-16 |
-| End | 2027-01-16 |
+| Weight | 50.0 |
+| Organizer | UofTCTF |
+| Start | 2027-01-09 |
+| End | 2027-01-11 |
 
 ### Description
 
-Black Owl is a 4-hour onsite Jeopardy CTF organized by Polybreach, the cybersecurity student association of Polytech Dijon (France). The 2027 edition is the third one and welcomes 250 players in teams of 4.
-
-Two tracks are available: Beginner and Advanced. Challenges cover web, crypto, forensics, ...
+UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
