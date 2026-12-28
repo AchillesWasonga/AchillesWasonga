@@ -1,4 +1,4 @@
-# Security Research — 2026-12-27
+# Security Research — 2026-12-28
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
@@ -6,10 +6,9 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/) | 26 | 0 |
-| [Query Git with SQL](https://github.com/patrickdevivo/askgit) | 20 | 0 |
-| [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) | 211 | 213 |
-| [zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0](https://github.com/MuhammadSadiyev/zllm) | 25 | 2 |
+| [US Has Attacked Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military) | 229 | 128 |
+| [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) | 618 | 184 |
+| [Trump says US has launched strikes on Cuba in a major escalation](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) | 12 | 4 |
 
 ## arXiv · Latest Papers (cs.CR)
 
