@@ -1,20 +1,22 @@
-# CTF Challenge of the Day — 2026-12-27
+# CTF Challenge of the Day — 2026-12-28
 
-> Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:06 UTC
 
-## [UofTCTF 2027](https://ctf.uoftctf.org/)
+## [KnightCTF 2027](https://2027.knightctf.com/)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 50.0 |
-| Organizer | UofTCTF |
-| Start | 2027-01-09 |
-| End | 2027-01-11 |
+| Weight | 27.68 |
+| Organizer | Knight Squad |
+| Start | 2027-01-20 |
+| End | 2027-01-21 |
 
 ### Description
 
-UofTCTF 2027 is the annual capture-the-flag competition organized by the UofTCTF team. This year’s event will take place online from January 8, 2027, at 7:00 PM EST to January 10, 2027, at 7:00 PM EST. It will be a jeopardy-style CTF with classic categories like web, pwn, crypto, rev, forensics, and...
+KnightCTF 2027 is an international Jeopardy-style Capture The Flag (CTF) competition organized by Knight Squad from Bangladesh.
+
+The competition is designed for cybersecurity enthusiasts, students, professionals, and CTF players of all skill levels. Participants will face a variety of challenges a...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
