@@ -1,4 +1,4 @@
-# Security Research — 2026-12-30
+# Security Research — 2026-12-31
 
 > Auto-fetched daily from Hacker News and arXiv cs.CR · Last updated: 11:02 UTC
 
@@ -6,22 +6,27 @@
 
 | Title | Points | Comments |
 |-------|--------|----------|
-| [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman) | 131 | 27 |
-| [Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?](https://news.ycombinator.com/item?id=51104172) | 79 | 65 |
-| [Google says cutting-edge AI code stolen in Christmas hack](https://www.bbc.co.uk/news/articles/cw3dd82971jgo) | 9 | 2 |
+| [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/) | 242 | 93 |
+| [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) | 1036 | 222 |
+| [Local privilege escalation in touchpad driver old Asus laptops](https://www.cve.org/CVERecord?id=CVE-2026-137719) | 8 | 3 |
+| [ARTEX attacks and how to stop them](https://stopartex.com/ttps) | 21 | 22 |
+| [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) | 214 | 79 |
+| [WhatsApp's Metadata Collection Undermines End-to-End Encryption](https://asturksever.github.io/Geoscope/) | 10 | 0 |
+| [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html) | 166 | 107 |
+| [Reverse engineering the Loona pet robot's local protocol](https://github.com/AndreiAvadanei/loona-robot/blob/main/docs/re/app-protocol/README.md) | 5 | 1 |
 
 ## arXiv · Latest Papers (cs.CR)
 
 | Title | Authors | Published |
 |-------|---------|-----------|
-| [Trojan Workers in Decentralized LLM Inference](http://arxiv.org/abs/2612.47153v1) | Niccolò Ronchetti | 2026-12-29 |
-| [LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models](http://arxiv.org/abs/2612.47034v1) | Chamara Vishwajith, Viranga Weerabandara et al. | 2026-12-29 |
-| [Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment](http://arxiv.org/abs/2612.47003v1) | Parwat Singh Anjana, Rohit Kapoor | 2026-12-29 |
-| [Quantum polarization in the full natural regime](http://arxiv.org/abs/2612.46995v1) | Yupan Liu | 2026-12-29 |
-| [When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates](http://arxiv.org/abs/2612.46938v1) | Yuheng Zhang, Yuxuan Zhou et al. | 2026-12-29 |
-| [Classical Verification of Quantum Sampling with Negligible Error](http://arxiv.org/abs/2612.46937v1) | Kai-Min Chung, Alexandru Cojocaru et al. | 2026-12-29 |
-| [MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory](http://arxiv.org/abs/2612.46914v1) | Aditya Jain, Anmol Pandey et al. | 2026-12-29 |
-| [More Bang for Your Buck: Advanced Cryptography from Subexponential Hardness of an NP-Complete Problem](http://arxiv.org/abs/2612.46855v1) | Jonathan Katz | 2026-12-29 |
+| [Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption](http://arxiv.org/abs/2612.49159v1) | Antonio Guimarães, Chunlei Li et al. | 2026-12-30 |
+| [An Optimal Memory Lower Bound for Learning Parity with Noise](http://arxiv.org/abs/2612.49123v1) | Alexander A. Sherstov, Andrey A. Storozhenko | 2026-12-30 |
+| [A panoramic model of quantum information in spacetime](http://arxiv.org/abs/2612.49012v1) | Renato Renner, Ramona Wolf | 2026-12-30 |
+| [How Robust are Diffusion Classifiers to Data Poisoning Attacks?](http://arxiv.org/abs/2612.48958v1) | Mohammad Hosseinpour, Mohammad Mahmoody | 2026-12-30 |
+| [Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit](http://arxiv.org/abs/2612.48833v1) | Krishna Teja Medam | 2026-12-30 |
+| [Cardinality-Preserving Continual Release of Private Synthetic Longitudinal Data](http://arxiv.org/abs/2612.48806v1) | Negar Babashah, Anamay Chaturvedi et al. | 2026-12-30 |
+| [EPA: Extensible Post-Quantum Authorization](http://arxiv.org/abs/2612.48789v1) | Marco A. Marques, Marcos A. Simplicio et al. | 2026-12-30 |
+| [SACT: Selective Authorization for Cooperative agenTs](http://arxiv.org/abs/2612.48687v1) | Marco A. Marques, Charles C. Miers et al. | 2026-12-30 |
 
 ---
 *Sources: [Hacker News](https://news.ycombinator.com) · [arXiv cs.CR](https://arxiv.org/list/cs.CR/recent)*
