@@ -198,3 +198,4 @@
 | 2026-12-29 | UP | UP | UP | UP | UP | UP | UP |
 | 2026-12-30 | UP | UP | UP | UP | UP | UP | UP |
 | 2026-12-31 | UP | UP | UP | UP | UP | UP | UP |
+| 2027-01-01 | UP | UP | UP | UP | UP | UP | UP |
