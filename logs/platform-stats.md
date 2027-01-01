@@ -1,4 +1,4 @@
-# Platform Stats — 2026-12-31
+# Platform Stats — 2027-01-01
 
 > Auto-fetched daily · Last updated: 12:00 UTC
 
