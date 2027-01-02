@@ -1,22 +1,20 @@
-# CTF Challenge of the Day — 2027-01-01
+# CTF Challenge of the Day — 2027-01-02
 
-> Auto-fetched daily from CTFtime · Last updated: 09:04 UTC
+> Auto-fetched daily from CTFtime · Last updated: 09:03 UTC
 
-## [KnightCTF 2027](https://2027.knightctf.com/)
+## [Entropy CTF](https://ctf.rarebytehub.com/events/entropy)
 
 | Field | Value |
 |-------|-------|
 | Format | Jeopardy |
-| Weight | 27.68 |
-| Organizer | Knight Squad |
-| Start | 2027-01-20 |
-| End | 2027-01-21 |
+| Weight | 0.0 |
+| Organizer | Rare Byte Hub |
+| Start | 2027-01-16 |
+| End | 2027-01-17 |
 
 ### Description
 
-KnightCTF 2027 is an international Jeopardy-style Capture The Flag (CTF) competition organized by Knight Squad from Bangladesh.
-
-The competition is designed for cybersecurity enthusiasts, students, professionals, and CTF players of all skill levels. Participants will face a variety of challenges a...
+Entropy CTF is a Jeopardy-style, team-based Capture The Flag competition organized by Rare Byte Hub. It features challenges in web exploitation, cryptography, reverse engineering, forensics, miscellaneous and more, with difficulty levels ranging from beginner-friendly to advanced, so players of ever...
 
 ---
 *Sources: [CTFtime](https://ctftime.org) · [PicoCTF](https://picoctf.org) · [HackTheBox](https://hackthebox.com)*
